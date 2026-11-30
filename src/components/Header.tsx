@@ -62,6 +62,9 @@ export default function Header() {
           <Link href="/whitepapers" className="text-[15px] font-medium text-slate-800 hover:text-slate-950">
             White Papers
           </Link>
+          <Link href="/sell-your-brand" className="text-[15px] font-medium text-slate-800 hover:text-slate-950">
+            Sell Your Brand
+          </Link>
           <Link href="/careers" className="text-[15px] font-medium text-slate-800 hover:text-slate-950">
             Careers
           </Link>
@@ -107,6 +110,9 @@ export default function Header() {
             </Link>
             <Link href="/whitepapers" className="py-2 text-slate-800" onClick={() => setMobileOpen(false)}>
               White Papers
+            </Link>
+            <Link href="/sell-your-brand" className="py-2 text-slate-800" onClick={() => setMobileOpen(false)}>
+              Sell Your Brand
             </Link>
             <Link href="/careers" className="py-2 text-slate-800" onClick={() => setMobileOpen(false)}>
               Careers

@@ -71,6 +71,19 @@ export default async function WhitePaperPage({ params }: Params) {
         <div className="container-px mx-auto max-w-3xl py-10 text-[17px]">
           <RenderBlocks blocks={w.body} />
 
+          {w.slug.includes("roll-up") && (
+            <div className="mt-14 rounded-xl border-2 border-amber bg-amber/5 p-8">
+              <div className="text-xs font-semibold uppercase tracking-widest text-amber-dark">For founders</div>
+              <div className="mt-2 font-heading text-xl font-bold text-slate-950">Thinking of selling your brand or bringing in an investor?</div>
+              <p className="mt-2 text-slate-600">
+                Check your eligibility in a minute. Pexeta screens brands and introduces eligible ones to partner acquirers and investors, only with your consent.
+              </p>
+              <Link href="/sell-your-brand" className="mt-5 inline-block rounded-md bg-slate-950 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-800">
+                Sell your brand
+              </Link>
+            </div>
+          )}
+
           <div className="mt-14 rounded-xl bg-slate-950 p-8 text-white">
             <div className="text-xs font-semibold uppercase tracking-widest text-amber">Pexeta marketplace services</div>
             <div className="mt-2 font-heading text-xl font-bold">Start with a free audit of your top listings</div>

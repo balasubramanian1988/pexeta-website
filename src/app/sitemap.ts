@@ -13,6 +13,7 @@ const routes = [
   "/contact",
   "/blog",
   "/whitepapers",
+  "/sell-your-brand",
   "/privacy-policy",
   "/terms",
   "/refund-policy",
