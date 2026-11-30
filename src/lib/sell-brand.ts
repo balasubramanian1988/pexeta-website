@@ -18,7 +18,7 @@ export const YEARS_SELLING = [
 
 export const TRADEMARK = [
   { value: "registered", label: "Registered" },
-  { value: "applied", label: "Applied, pending" },
+  { value: "applied", label: "Applied for" },
   { value: "none", label: "No trademark" },
 ] as const;
 
