@@ -57,6 +57,10 @@ export default function SellYourBrandPage() {
                 the post-aggregator era and Brand Roll-up 2.0 in India
               </Link>.
             </p>
+            <p className="mt-2 text-sm text-slate-600">
+              Are you an investor or acquirer?{" "}
+              <Link href="/brand-investor-tieups" className="font-semibold text-slate-950 underline">Partner with Pexeta</Link>.
+            </p>
           </div>
           <div id="apply" className="rounded-xl border border-border bg-white p-7 shadow-sm">
             <SellBrandForm />

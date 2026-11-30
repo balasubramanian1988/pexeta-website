@@ -14,6 +14,7 @@ const routes = [
   "/blog",
   "/whitepapers",
   "/sell-your-brand",
+  "/brand-investor-tieups",
   "/privacy-policy",
   "/terms",
   "/refund-policy",

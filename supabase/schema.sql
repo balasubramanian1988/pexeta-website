@@ -37,3 +37,22 @@ create table if not exists public.brand_submissions (
   details jsonb
 );
 alter table public.brand_submissions enable row level security;
+
+-- "Brand Investor Tie-ups" registrations (pexeta.in/brand-investor-tieups). Run once in the Supabase SQL editor.
+create table if not exists public.investor_tieups (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  name text not null,
+  firm text,
+  email text not null,
+  phone text not null,
+  website text,
+  investor_type text not null,
+  ticket_size text not null,
+  deal_interests text[] default '{}',
+  sectors text[] default '{}',
+  notes text,
+  status text not null default 'new',
+  details jsonb
+);
+alter table public.investor_tieups enable row level security;

@@ -31,6 +31,7 @@ export default function Footer() {
               <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
               <li><Link href="/whitepapers" className="hover:text-white">White Papers</Link></li>
               <li><Link href="/sell-your-brand" className="hover:text-white">Sell Your Brand</Link></li>
+              <li><Link href="/brand-investor-tieups" className="hover:text-white">Brand Investor Tie-ups</Link></li>
               <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
             </ul>
           </div>
