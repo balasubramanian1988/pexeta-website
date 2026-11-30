@@ -3,9 +3,9 @@ import type { BlogPost } from "./types";
 export const sellingOnQuickCommerce: BlogPost = {
   slug: "selling-on-blinkit-zepto-instamart-guide",
   title: "Selling on Blinkit, Zepto and Instamart: A Brand's Guide to Quick Commerce",
-  titleTag: "How to Sell on Blinkit, Zepto & Instamart (2026): Guide for Brands",
+  titleTag: "How to Sell on Blinkit, Zepto & Instamart: Brand Guide 2026",
   metaDescription:
-    "How quick commerce works for brands in India: onboarding on Blinkit, Zepto and Swiggy Instamart, dark-store supply, documents, margins, ads and the metrics that decide your rank.",
+    "How brands get onboarded on Blinkit, Zepto and Swiggy Instamart: documents, dark-store supply, margins, ads and the metrics that decide your rank.",
   excerpt:
     "Quick commerce has become a major channel for FMCG, personal care and household brands. Here's how onboarding, supply and visibility work on Blinkit, Zepto and Instamart.",
   category: "Quick Commerce",

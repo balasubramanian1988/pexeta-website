@@ -3,9 +3,9 @@ import type { BlogPost } from "./types";
 export const amazonSponsoredAdsTypes: BlogPost = {
   slug: "amazon-sponsored-products-brands-display-guide",
   title: "Sponsored Products, Sponsored Brands or Sponsored Display: Which Amazon Ad Should You Use?",
-  titleTag: "Sponsored Products vs Sponsored Brands vs Display: Amazon India Guide (2026)",
+  titleTag: "Sponsored Products on Amazon India vs Brands & Display (2026)",
   metaDescription:
-    "What are Amazon Sponsored Products, and how do they differ from Sponsored Brands and Sponsored Display? A plain-English guide for Indian sellers: what each does, who can use it and how to split your budget.",
+    "What Amazon Sponsored Products are, how they differ from Sponsored Brands and Sponsored Display, who can run each, and how Indian sellers should split budget.",
   excerpt:
     "Amazon gives you three main ad formats, and each does a different job. Here's when to use Sponsored Products, Sponsored Brands and Sponsored Display, and how to split your budget.",
   category: "Amazon Ads",

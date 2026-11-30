@@ -3,7 +3,7 @@ import type { BlogPost } from "./types";
 export const flipkartMinutesAmazonNowForBrands: BlogPost = {
   slug: "flipkart-minutes-amazon-now-for-brands",
   title: "Flipkart Minutes and Amazon Now: What the New Quick Commerce Players Mean for Brands",
-  titleTag: "Flipkart Minutes and Amazon Now for Brands and Sellers: Reach, Expansion and How to Prepare (2026)",
+  titleTag: "Amazon Now vs Flipkart Minutes: What Brands Should Know (2026)",
   metaDescription: "Flipkart Minutes and Amazon Now have expanded fast since 2025. A dated timeline, their reported store networks and cities, what they sell, and what brands already on Flipkart and Amazon should do now.",
   excerpt: "Flipkart and Amazon have both built quick commerce networks in under two years. Here's the dated record of their growth and what it means for brands already selling on them.",
   category: "Quick Commerce",

@@ -3,9 +3,9 @@ import type { BlogPost } from "./types";
 export const sellingOnMeeshoGuide: BlogPost = {
   slug: "selling-on-meesho-zero-commission-guide",
   title: "Selling on Meesho in 2026: Zero Commission, What You Still Pay, and Who It Suits",
-  titleTag: "Selling on Meesho 2026: Zero Commission, Real Costs, GST and Enrolment ID Rules (India Seller Guide)",
+  titleTag: "Sell on Meesho Without GST? Enrolment ID Rules & Costs 2026",
   metaDescription:
-    "Meesho charges sellers no commission. Here's how it makes money instead, what sellers still pay (shipping, returns, ads), how the non-GST Enrolment ID route works, and how to decide if Meesho fits your brand next to Amazon and Flipkart.",
+    "Meesho charges no commission. How the non-GST Enrolment ID route works (intra-state sales only), what sellers still pay, and who Meesho suits.",
   excerpt:
     "Meesho charges no commission, but that isn't the whole cost. Here's what sellers pay, how selling without GST works, and how to decide whether Meesho fits your brand.",
   category: "Marketplace Strategy",

@@ -3,9 +3,9 @@ import type { BlogPost } from "./types";
 export const quickCommerceInventoryLedModelBrands: BlogPost = {
   slug: "quick-commerce-inventory-led-model-brands",
   title: "Quick Commerce's Inventory-Led Shift: What Blinkit and Instamart Buying Your Stock Means for Brands",
-  titleTag: "Blinkit and Instamart Inventory-Led Model: What It Means for Brands",
+  titleTag: "Inventory-Led Model in Quick Commerce: Blinkit & Instamart",
   metaDescription:
-    "Blinkit now buys most of what it sells, and Instamart has cleared the way to follow. What the inventory-led model changes for brands: POs, pricing, losses and working capital.",
+    "What the inventory-led model is, why Blinkit now buys most of what it sells, and how it changes POs, pricing, margins and working capital for brands.",
   excerpt:
     "Blinkit moved from a marketplace to buying and owning its stock, and Swiggy has cleared the regulatory step for Instamart to do the same. Here's what has changed, the numbers behind it, and what brands should check in their supply relationship.",
   category: "Quick Commerce",

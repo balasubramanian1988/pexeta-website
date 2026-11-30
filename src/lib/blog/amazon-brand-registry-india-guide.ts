@@ -3,9 +3,9 @@ import type { BlogPost } from "./types";
 export const amazonBrandRegistryIndia: BlogPost = {
   slug: "amazon-brand-registry-india-guide",
   title: "Amazon Brand Registry in India: Eligibility, Trademark Filing and What It Unlocks",
-  titleTag: "Amazon Brand Registry India (2026): Trademark Eligibility, Cost, Enrolment & Benefits",
+  titleTag: "Amazon Brand Registry India: Eligibility, Trademark & Steps (2026)",
   metaDescription:
-    "How to enrol in Amazon Brand Registry in India: the pending or registered trademark you need, filing a trademark on IP India (₹4,500 per class for individuals and MSMEs), enrolment steps, and the tools it unlocks, from A+ Content and Brand Stores to Report a Violation and Project Zero.",
+    "How to get Amazon Brand Registry in India: the trademark you need (registered or pending), the IP India filing fee, enrolment steps and what it unlocks.",
   excerpt:
     "Brand Registry is free, but it needs a trademark. Here's what Amazon.in asks for, how to file your trademark on IP India, and which selling and protection tools open up once you're enrolled.",
   category: "Amazon Operations",
