@@ -60,6 +60,7 @@ import { amazonBusinessB2bSellersIndia } from "./amazon-business-b2b-sellers-ind
 import { amazonBrandRegistryIndia } from "./amazon-brand-registry-india-guide";
 import { amazonCouponsLightningDealsIndia } from "./amazon-coupons-lightning-deals-india";
 import { amazonBrandStoreIndiaGuide } from "./amazon-brand-store-india-guide";
+import { sellingOnJiomartGuide } from "./selling-on-jiomart-guide";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -114,6 +115,7 @@ const ALL: BlogPost[] = [
   amazonBrandRegistryIndia,
   amazonCouponsLightningDealsIndia,
   amazonBrandStoreIndiaGuide,
+  sellingOnJiomartGuide,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
