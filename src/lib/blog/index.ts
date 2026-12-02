@@ -61,6 +61,7 @@ import { amazonBrandRegistryIndia } from "./amazon-brand-registry-india-guide";
 import { amazonCouponsLightningDealsIndia } from "./amazon-coupons-lightning-deals-india";
 import { amazonBrandStoreIndiaGuide } from "./amazon-brand-store-india-guide";
 import { sellingOnJiomartGuide } from "./selling-on-jiomart-guide";
+import { sellingOnFlipkartGuide } from "./selling-on-flipkart-guide";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -116,6 +117,7 @@ const ALL: BlogPost[] = [
   amazonCouponsLightningDealsIndia,
   amazonBrandStoreIndiaGuide,
   sellingOnJiomartGuide,
+  sellingOnFlipkartGuide,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
