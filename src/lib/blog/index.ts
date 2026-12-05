@@ -64,6 +64,7 @@ import { sellingOnJiomartGuide } from "./selling-on-jiomart-guide";
 import { sellingOnFlipkartGuide } from "./selling-on-flipkart-guide";
 import { sellingOnNykaaGuide } from "./selling-on-nykaa-guide";
 import { fssaiLicenceSellingFoodOnline } from "./fssai-licence-selling-food-online-marketplaces";
+import { sellingOnSwiggyInstamartGuide } from "./selling-on-swiggy-instamart-guide";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -122,6 +123,7 @@ const ALL: BlogPost[] = [
   sellingOnFlipkartGuide,
   sellingOnNykaaGuide,
   fssaiLicenceSellingFoodOnline,
+  sellingOnSwiggyInstamartGuide,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
