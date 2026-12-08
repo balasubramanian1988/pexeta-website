@@ -10,7 +10,7 @@ export default function PrivacyPolicyPage() {
     <section className="py-16">
       <div className="container-px mx-auto max-w-3xl">
         <h1 className="font-heading text-3xl font-extrabold text-slate-950">Privacy Policy</h1>
-        <p className="mt-2 text-sm text-slate-500">Last updated: September 10, 2026</p>
+        <p className="mt-2 text-sm text-slate-500">Last updated: December 8, 2026</p>
 
         <div className="prose-content mt-8 space-y-6 text-sm leading-relaxed text-slate-700">
           <p>
@@ -47,6 +47,22 @@ export default function PrivacyPolicyPage() {
               Form submissions are stored securely and are accessible only
               to our internal team for the purpose of following up on your
               enquiry.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="font-heading text-lg font-bold text-slate-950">Cookies and advertising</h2>
+            <p className="mt-2">
+              Our blog pages may show ads served by Google AdSense. Google and
+              other third-party vendors use cookies to serve ads based on your
+              previous visits to this website and other websites. Google&apos;s
+              use of advertising cookies lets it and its partners serve ads to
+              you based on those visits. You can opt out of personalised
+              advertising in Google&apos;s{" "}
+              <a href="https://adssettings.google.com" className="text-blue underline" target="_blank" rel="noopener noreferrer">Ads Settings</a>
+              , and read{" "}
+              <a href="https://policies.google.com/technologies/partner-sites" className="text-blue underline" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>
+              . You can also block or delete cookies in your browser settings.
             </p>
           </div>
 

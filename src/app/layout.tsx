@@ -20,6 +20,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.pexeta.in"),
+  other: { 'google-adsense-account': 'ca-pub-3978459730827197' },
   title: {
     default: "Pexeta.in | Amazon & Omnichannel E-commerce Growth Agency",
     template: "%s | Pexeta",

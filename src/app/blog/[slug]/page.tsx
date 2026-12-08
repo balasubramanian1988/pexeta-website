@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { POSTS, POST_MAP } from "@/lib/blog";
 import RenderBlocks from "../renderBlocks";
+import { AdSenseScript, AdSlot } from "@/components/AdSense";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -63,12 +64,16 @@ export default async function BlogPostPage({ params }: Params) {
   const svc = p.category === "Quick Commerce"
     ? { eyebrow: "Pexeta quick commerce services", heading: "Selling on Blinkit, Zepto or Instamart?", text: "We manage purchase orders, dark-store operations and ads on quick-commerce apps for brands, so you grow without losing margin.", href: "/services/quick-commerce", linkLabel: "Quick commerce services" }
     : { eyebrow: "Pexeta marketplace services", heading: "Want us to look at your account?", text: "Get a free audit of your Amazon, Flipkart, Myntra or FirstCry account: ads, listings, account health and profitability.", href: "/services/marketplaces", linkLabel: "Marketplace services" };
+  // Mid-article ad goes just before the second H2, so it never sits above the intro
+  const h2s = p.body.map((b, i) => (b.kind === "h2" ? i : -1)).filter((i) => i >= 0);
+  const midAd = h2s.length >= 2 ? h2s[1] : 0;
   const related = POSTS.filter((x) => x.slug !== p.slug && x.category === p.category).slice(0, 2);
   const more = related.length < 2 ? POSTS.filter((x) => x.slug !== p.slug && !related.includes(x)).slice(0, 2 - related.length) : [];
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <AdSenseScript />
       <article>
         <header className="border-b border-border bg-ice py-14">
           <div className="container-px mx-auto max-w-3xl">
@@ -82,7 +87,16 @@ export default async function BlogPostPage({ params }: Params) {
         </header>
 
         <div className="container-px mx-auto max-w-3xl py-10 text-[17px]">
-          <RenderBlocks blocks={p.body} />
+          {midAd > 0 ? (
+            <>
+              <RenderBlocks blocks={p.body.slice(0, midAd)} />
+              <AdSlot />
+              <RenderBlocks blocks={p.body.slice(midAd)} />
+            </>
+          ) : (
+            <RenderBlocks blocks={p.body} />
+          )}
+          <AdSlot />
 
           <div className="mt-14 rounded-xl bg-slate-950 p-8 text-white">
             <div className="text-xs font-semibold uppercase tracking-widest text-amber">{svc.eyebrow}</div>
