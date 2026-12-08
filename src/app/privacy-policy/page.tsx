@@ -80,12 +80,6 @@ export default function PrivacyPolicyPage() {
               Questions about this policy can be sent to support@pexeta.in.
             </p>
           </div>
-
-          <p className="rounded-md bg-ice p-4 text-xs text-slate-500">
-            This is a draft policy generated for launch purposes. Have it
-            reviewed by a lawyer before going live, particularly around
-            DPDP Act 2023 compliance for Indian users.
-          </p>
         </div>
       </div>
     </section>

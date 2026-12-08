@@ -57,13 +57,6 @@ export default function RefundPolicyPage() {
               For billing questions, contact support@pexeta.in.
             </p>
           </div>
-
-          <p className="rounded-md bg-ice p-4 text-xs text-slate-500">
-            This is a draft generated for launch purposes. Confirm these
-            terms match your actual billing practices and have it reviewed
-            by a lawyer before going live — this page is required for
-            payment gateway (Razorpay/Cashfree) activation.
-          </p>
         </div>
       </div>
     </section>

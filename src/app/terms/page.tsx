@@ -70,12 +70,6 @@ export default function TermsPage() {
               Chennai, Tamil Nadu having exclusive jurisdiction.
             </p>
           </div>
-
-          <p className="rounded-md bg-ice p-4 text-xs text-slate-500">
-            This is a draft generated for launch purposes. Have it reviewed
-            by a lawyer and aligned with your actual signed client
-            agreements before going live.
-          </p>
         </div>
       </div>
     </section>
