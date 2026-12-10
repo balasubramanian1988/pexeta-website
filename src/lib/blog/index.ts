@@ -20,6 +20,7 @@ import { sellingOnQuickCommerce } from "./selling-on-quick-commerce-india";
 import { amazonIndiaProfitPerUnit } from "./amazon-india-profit-per-unit";
 import { flipkartAdsPlaPcaGuide } from "./flipkart-ads-pla-pca-guide";
 import { winAmazonBuyBoxIndia } from "./win-amazon-buy-box-india";
+import { amazonProductOpportunityExplorerGuide } from "./amazon-product-opportunity-explorer-guide";
 import { amazonIndiaSellerFees2026 } from "./amazon-india-seller-fees-2026";
 import { sellingOnFirstcryGuide } from "./selling-on-firstcry-guide";
 import { amazonListingSeoIndiaKeywordsTitles } from "./amazon-listing-seo-india-keywords-titles";
@@ -83,6 +84,7 @@ const ALL: BlogPost[] = [
   amazonIndiaProfitPerUnit,
   flipkartAdsPlaPcaGuide,
   winAmazonBuyBoxIndia,
+  amazonProductOpportunityExplorerGuide,
   amazonIndiaSellerFees2026,
   sellingOnFirstcryGuide,
   amazonListingSeoIndiaKeywordsTitles,
