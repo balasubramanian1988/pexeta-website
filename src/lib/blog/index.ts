@@ -22,6 +22,7 @@ import { flipkartAdsPlaPcaGuide } from "./flipkart-ads-pla-pca-guide";
 import { winAmazonBuyBoxIndia } from "./win-amazon-buy-box-india";
 import { amazonProductOpportunityExplorerGuide } from "./amazon-product-opportunity-explorer-guide";
 import { sellingOnTataCliqGuide } from "./selling-on-tata-cliq-guide";
+import { sellOnlineWithoutGstEnrolmentNumberMarketplaces } from "./sell-online-without-gst-enrolment-number-marketplaces";
 import { amazonIndiaSellerFees2026 } from "./amazon-india-seller-fees-2026";
 import { sellingOnFirstcryGuide } from "./selling-on-firstcry-guide";
 import { amazonListingSeoIndiaKeywordsTitles } from "./amazon-listing-seo-india-keywords-titles";
@@ -87,6 +88,7 @@ const ALL: BlogPost[] = [
   winAmazonBuyBoxIndia,
   amazonProductOpportunityExplorerGuide,
   sellingOnTataCliqGuide,
+  sellOnlineWithoutGstEnrolmentNumberMarketplaces,
   amazonIndiaSellerFees2026,
   sellingOnFirstcryGuide,
   amazonListingSeoIndiaKeywordsTitles,
