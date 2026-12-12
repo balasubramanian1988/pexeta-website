@@ -6,6 +6,7 @@ const routes = [
   "",
   "/services/marketplaces",
   "/services/quick-commerce",
+  "/services/shopify",
   "/case-studies",
   "/pricing",
   "/about",

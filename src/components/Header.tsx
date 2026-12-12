@@ -8,6 +8,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 const serviceLinks = [
   { href: "/services/marketplaces", label: "Marketplace Growth", sub: "Amazon, Flipkart, Myntra, FirstCry" },
   { href: "/services/quick-commerce", label: "Quick Commerce", sub: "Blinkit, Zepto, Instamart, BigBasket" },
+  { href: "/services/shopify", label: "Shopify Stores", sub: "Store setup, migration and management" },
 ];
 
 export default function Header() {

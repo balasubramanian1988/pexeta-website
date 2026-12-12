@@ -18,6 +18,7 @@ export default function Footer() {
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link href="/services/marketplaces" className="hover:text-white">Marketplace Growth</Link></li>
               <li><Link href="/services/quick-commerce" className="hover:text-white">Quick Commerce</Link></li>
+              <li><Link href="/services/shopify" className="hover:text-white">Shopify Stores</Link></li>
               <li><Link href="/pricing" className="hover:text-white">Engagement Models</Link></li>
             </ul>
           </div>

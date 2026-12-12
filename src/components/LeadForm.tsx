@@ -4,7 +4,7 @@ import { useState } from "react";
 import { trackLead } from "@/lib/track";
 
 const revenueBands = ["Under ₹2L", "₹2L – ₹10L", "₹10L – ₹25L", "₹25L+"];
-const channels = ["Amazon", "Flipkart", "Myntra", "FirstCry", "Blinkit", "Instamart", "Zepto", "BigBasket"];
+const channels = ["Amazon", "Flipkart", "Myntra", "FirstCry", "Blinkit", "Instamart", "Zepto", "BigBasket", "Shopify"];
 
 type Status = "idle" | "submitting" | "success" | "error";
 
