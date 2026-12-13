@@ -72,6 +72,7 @@ import { flipkartBrandApprovalCategoryApprovalGuide } from "./flipkart-brand-app
 import { sellingOnZeptoGuide } from "./selling-on-zepto-guide";
 import { sellingOnAjioGuide } from "./selling-on-ajio-guide";
 import { amazonGlobalSellingIndiaExportGuide } from "./amazon-global-selling-india-export-guide";
+import { shopifyVsAmazonOnlyIndianBrands } from "./shopify-vs-amazon-only-indian-brands-own-store";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -138,6 +139,7 @@ const ALL: BlogPost[] = [
   sellingOnZeptoGuide,
   sellingOnAjioGuide,
   amazonGlobalSellingIndiaExportGuide,
+  shopifyVsAmazonOnlyIndianBrands,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
