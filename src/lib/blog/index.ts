@@ -73,6 +73,7 @@ import { sellingOnZeptoGuide } from "./selling-on-zepto-guide";
 import { sellingOnAjioGuide } from "./selling-on-ajio-guide";
 import { amazonGlobalSellingIndiaExportGuide } from "./amazon-global-selling-india-export-guide";
 import { shopifyVsAmazonOnlyIndianBrands } from "./shopify-vs-amazon-only-indian-brands-own-store";
+import { shopifyPaymentGatewaysIndia } from "./shopify-payment-gateways-india-razorpay-payu-cashfree";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -140,6 +141,7 @@ const ALL: BlogPost[] = [
   sellingOnAjioGuide,
   amazonGlobalSellingIndiaExportGuide,
   shopifyVsAmazonOnlyIndianBrands,
+  shopifyPaymentGatewaysIndia,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
