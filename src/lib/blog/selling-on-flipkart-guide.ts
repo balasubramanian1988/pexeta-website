@@ -11,7 +11,7 @@ export const sellingOnFlipkartGuide: BlogPost = {
   category: "Marketplace Strategy",
   author: "Pexeta Team",
   datePublished: "2026-12-02",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-15",
   readMinutes: 6,
   keywords: [
     "how to sell on flipkart",
@@ -24,6 +24,7 @@ export const sellingOnFlipkartGuide: BlogPost = {
   verifyNote:
     "Official seller.flipkart.com pages returned no readable content to the fetcher; fees-and-commission page was not reachable. Facts are from Unicommerce (Aug 2026: free registration, steps incl. OTP, All Categories vs Only Books, signature, store/pickup, bank matching GST, docs by entity, approval 1–3 business days, settlement ~7 business days after delivery), echai.ventures (checked 17 Nov 2026: books need PAN only, listing live in under 2 hours, payment speed by tier as fast as 7 days, sample rate card), IndiaFilings (GSTIN mandatory, update GSTIN for TCS credit). Fee figures from the sample rate card are not quoted in the post; it points to the dashboard and our zero-commission post.",
   body: [
+    { kind: "p", text: "**Looking for the Flipkart seller login?** Flipkart Seller Hub, where registered sellers sign in, is at [seller.flipkart.com](https://seller.flipkart.com). This guide is for brands planning to start selling on Flipkart." },
     { kind: "p", text: "Flipkart is usually the second marketplace a brand adds after Amazon, and the onboarding is short if your documents are in order. Registration is free on Flipkart Seller Hub; your costs come per order. Here's the process, what to keep ready, and what to check before your first listing goes live." },
     { kind: "quote", text: "You need a **GSTIN** to sell in every category except books (books need only a PAN), a **bank account** in the business's name, and a **pickup address**. Approval usually takes 1–3 business days after your documents are verified." },
 
