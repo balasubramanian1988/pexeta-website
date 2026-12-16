@@ -4,7 +4,7 @@ import { Rocket, Users, TrendingUp, Handshake, Mail, MapPin, Clock, IndianRupee,
 export const metadata: Metadata = {
   title: "Careers: Account Manager, E-commerce, Business Development and HR jobs in Chennai",
   description:
-    "Pexeta is hiring an Account Manager (₹20,000 to ₹30,000 a month) and E-commerce, Business Development and HR Executives (₹15,000 a month take-home, freshers welcome) at our Selaiyur office, Chennai.",
+    "Pexeta is hiring an Account Manager (1 to 2 years' experience, ₹25,000 a month take-home) and E-commerce, Business Development and HR Executives (₹15,000 a month take-home, freshers welcome) at our Selaiyur office, Chennai.",
   alternates: { canonical: "/careers" },
 };
 
@@ -17,6 +17,7 @@ type Opening = {
   pay: string;
   salary: { min: number; max: number };
   freshers: boolean;
+  experience?: string;
   duties: string[];
   skills: string[];
 };
@@ -27,9 +28,10 @@ const openings: Opening[] = [
     title: "Account Manager",
     summary:
       "Own the relationship with our client brands: understand their goals, plan the work on their marketplace accounts, and keep them updated on results.",
-    pay: "₹20,000 to ₹30,000 a month",
-    salary: { min: 20000, max: 30000 },
+    pay: "₹25,000 a month take-home",
+    salary: { min: 25000, max: 25000 },
     freshers: false,
+    experience: "1 to 2 years of experience",
     duties: [
       "Be the main point of contact for a set of client brands, by call, email and WhatsApp",
       "Understand each brand's products, targets and priorities",
@@ -124,7 +126,7 @@ function jobPostingLd(o: Opening) {
       .map((d) => `<li>${d}</li>`)
       .join("")}</ul><p><b>What we look for:</b></p><ul>${o.skills
       .map((d) => `<li>${d}</li>`)
-      .join("")}</ul><p>Pay: ${o.pay}. Work from our Selaiyur office, Chennai, Monday to Friday, 10:00 am to 5:30 pm.${o.freshers ? " Freshers can apply." : ""} Email your CV to ${APPLY_EMAIL}.</p>`,
+      .join("")}</ul><p>Pay: ${o.pay}. Work from our Selaiyur office, Chennai, Monday to Friday, 10:00 am to 5:30 pm.${o.freshers ? " Freshers can apply." : o.experience ? ` Needs ${o.experience}.` : ""} Email your CV to ${APPLY_EMAIL}.</p>`,
     identifier: { "@type": "PropertyValue", name: "Pexeta", value: o.id },
     datePosted: "2026-12-16",
     employmentType: "FULL_TIME",
@@ -153,7 +155,9 @@ function jobPostingLd(o: Opening) {
           ? { "@type": "QuantitativeValue", value: o.salary.min, unitText: "MONTH" }
           : { "@type": "QuantitativeValue", minValue: o.salary.min, maxValue: o.salary.max, unitText: "MONTH" },
     },
-    ...(o.freshers ? { experienceRequirements: "no requirements" } : {}),
+    experienceRequirements: o.freshers
+      ? "no requirements"
+      : { "@type": "OccupationalExperienceRequirements", monthsOfExperience: 12 },
     directApply: false,
   };
 }
@@ -234,6 +238,7 @@ export default function CareersPage() {
                   <span className="rounded-full bg-amber/20 px-3 py-1 text-sm font-semibold text-slate-900">{o.pay}</span>
                 </div>
                 <p className="mt-2 text-slate-600">{o.summary}</p>
+                {o.experience && <p className="mt-1 text-sm font-semibold text-slate-800">Experience: {o.experience}</p>}
                 <div className="mt-5 grid gap-6 sm:grid-cols-2">
                   <div>
                     <h4 className="text-sm font-semibold text-slate-950">What you will do</h4>
