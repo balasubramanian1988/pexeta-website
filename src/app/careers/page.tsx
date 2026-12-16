@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { Rocket, Users, TrendingUp, Handshake, Mail, MapPin, Clock, IndianRupee, GraduationCap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Careers: E-commerce, Business Development and HR Executive jobs in Chennai",
+  title: "Careers: Account Manager, E-commerce, Business Development and HR jobs in Chennai",
   description:
-    "Pexeta is hiring an E-commerce Executive, a Business Development Executive and an HR Executive at our Selaiyur office, Chennai. Freshers can apply. ₹15,000 a month take-home.",
+    "Pexeta is hiring an Account Manager (₹20,000 to ₹30,000 a month) and E-commerce, Business Development and HR Executives (₹15,000 a month take-home, freshers welcome) at our Selaiyur office, Chennai.",
   alternates: { canonical: "/careers" },
 };
 
@@ -15,17 +15,43 @@ type Opening = {
   title: string;
   summary: string;
   pay: string;
+  salary: { min: number; max: number };
+  freshers: boolean;
   duties: string[];
   skills: string[];
 };
 
 const openings: Opening[] = [
   {
+    id: "account-manager",
+    title: "Account Manager",
+    summary:
+      "Own the relationship with our client brands: understand their goals, plan the work on their marketplace accounts, and keep them updated on results.",
+    pay: "₹20,000 to ₹30,000 a month",
+    salary: { min: 20000, max: 30000 },
+    freshers: false,
+    duties: [
+      "Be the main point of contact for a set of client brands, by call, email and WhatsApp",
+      "Understand each brand's products, targets and priorities",
+      "Plan monthly work on their Amazon, Flipkart and quick commerce accounts with our executives",
+      "Share weekly and monthly reports on sales, ads and account health, and explain the numbers",
+      "Raise issues early and follow them through to a fix",
+    ],
+    skills: [
+      "Clear, confident communication with business owners",
+      "Understanding of online marketplaces such as Amazon and Flipkart",
+      "Comfort with Excel or Google Sheets and reading sales reports",
+      "Organised, with good follow-up habits",
+    ],
+  },
+  {
     id: "ecommerce-executive",
     title: "E-commerce Executive",
     summary:
       "Run day-to-day work on our clients' seller accounts on Amazon, Flipkart and other marketplaces.",
     pay: "₹15,000 a month take-home",
+    salary: { min: 15000, max: 15000 },
+    freshers: true,
     duties: [
       "Upload and update product listings: titles, images, prices and stock",
       "Track orders, returns and stock levels, and flag problems early",
@@ -45,6 +71,8 @@ const openings: Opening[] = [
     summary:
       "Find brands and sellers who need help growing online, and bring them to Pexeta.",
     pay: "₹15,000 a month take-home, plus incentives",
+    salary: { min: 15000, max: 15000 },
+    freshers: true,
     duties: [
       "Find and reach out to brands and sellers by phone, email, LinkedIn and WhatsApp",
       "Set up meetings and calls between prospects and our team",
@@ -63,6 +91,8 @@ const openings: Opening[] = [
     title: "HR Executive",
     summary: "Handle hiring and day-to-day people work for our growing team.",
     pay: "₹15,000 a month take-home",
+    salary: { min: 15000, max: 15000 },
+    freshers: true,
     duties: [
       "Post job openings, screen applications and schedule interviews",
       "Handle onboarding paperwork for new joiners",
@@ -81,7 +111,7 @@ const openings: Opening[] = [
 const commonTerms = [
   { icon: MapPin, label: "Location", value: "Our Selaiyur office, Chennai (work from office only, no remote work)" },
   { icon: Clock, label: "Hours", value: "Monday to Friday, 10:00 am to 5:30 pm" },
-  { icon: GraduationCap, label: "Experience", value: "Freshers can apply" },
+  { icon: GraduationCap, label: "Experience", value: "Freshers can apply for the executive roles" },
   { icon: IndianRupee, label: "Type", value: "Full-time" },
 ];
 
@@ -94,7 +124,7 @@ function jobPostingLd(o: Opening) {
       .map((d) => `<li>${d}</li>`)
       .join("")}</ul><p><b>What we look for:</b></p><ul>${o.skills
       .map((d) => `<li>${d}</li>`)
-      .join("")}</ul><p>Pay: ${o.pay}. Work from our Selaiyur office, Chennai, Monday to Friday, 10:00 am to 5:30 pm. Freshers can apply. Email your CV to ${APPLY_EMAIL}.</p>`,
+      .join("")}</ul><p>Pay: ${o.pay}. Work from our Selaiyur office, Chennai, Monday to Friday, 10:00 am to 5:30 pm.${o.freshers ? " Freshers can apply." : ""} Email your CV to ${APPLY_EMAIL}.</p>`,
     identifier: { "@type": "PropertyValue", name: "Pexeta", value: o.id },
     datePosted: "2026-12-16",
     employmentType: "FULL_TIME",
@@ -118,9 +148,12 @@ function jobPostingLd(o: Opening) {
     baseSalary: {
       "@type": "MonetaryAmount",
       currency: "INR",
-      value: { "@type": "QuantitativeValue", value: 15000, unitText: "MONTH" },
+      value:
+        o.salary.min === o.salary.max
+          ? { "@type": "QuantitativeValue", value: o.salary.min, unitText: "MONTH" }
+          : { "@type": "QuantitativeValue", minValue: o.salary.min, maxValue: o.salary.max, unitText: "MONTH" },
     },
-    experienceRequirements: "no requirements",
+    ...(o.freshers ? { experienceRequirements: "no requirements" } : {}),
     directApply: false,
   };
 }
@@ -173,8 +206,8 @@ export default function CareersPage() {
         <div className="container-px mx-auto max-w-4xl">
           <h2 className="font-heading text-2xl font-bold text-slate-950">Current openings</h2>
           <p className="mt-3 max-w-2xl text-slate-600">
-            We have three full-time openings at our Selaiyur office in Chennai.
-            Freshers are welcome.
+            We have four full-time openings at our Selaiyur office in Chennai.
+            Freshers are welcome for the executive roles.
           </p>
 
           <dl className="mt-6 grid gap-3 rounded-xl border border-border bg-ice p-5 sm:grid-cols-2">
