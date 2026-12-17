@@ -75,6 +75,7 @@ import { amazonGlobalSellingIndiaExportGuide } from "./amazon-global-selling-ind
 import { shopifyVsAmazonOnlyIndianBrands } from "./shopify-vs-amazon-only-indian-brands-own-store";
 import { shopifyPaymentGatewaysIndia } from "./shopify-payment-gateways-india-razorpay-payu-cashfree";
 import { codRtoShopifyIndia } from "./cod-rto-shopify-india";
+import { shopifyPlansPricingIndia2026 } from "./shopify-plans-pricing-india-2026";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -144,6 +145,7 @@ const ALL: BlogPost[] = [
   shopifyVsAmazonOnlyIndianBrands,
   shopifyPaymentGatewaysIndia,
   codRtoShopifyIndia,
+  shopifyPlansPricingIndia2026,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
