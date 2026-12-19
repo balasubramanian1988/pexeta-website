@@ -77,6 +77,7 @@ import { shopifyPaymentGatewaysIndia } from "./shopify-payment-gateways-india-ra
 import { codRtoShopifyIndia } from "./cod-rto-shopify-india";
 import { shopifyPlansPricingIndia2026 } from "./shopify-plans-pricing-india-2026";
 import { woocommerceToShopifyMigrationIndia } from "./woocommerce-to-shopify-migration-india";
+import { myntraAdsPlaPcaDisplayGuide } from "./myntra-ads-pla-pca-display-guide";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -148,6 +149,7 @@ const ALL: BlogPost[] = [
   codRtoShopifyIndia,
   shopifyPlansPricingIndia2026,
   woocommerceToShopifyMigrationIndia,
+  myntraAdsPlaPcaDisplayGuide,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
