@@ -43,7 +43,7 @@ export const nykaaQ2Fy27WhatItMeansForBrands: BlogPost = {
 
     { kind: "h2", text: "What stands out for brands" },
     { kind: "ul", items: [
-      "**Fashion is growing faster than beauty.** Fashion GMV grew 42% against beauty's 25%. Nykaa has also added globally known fashion labels to its curation.",
+      "**Fashion is growing faster than beauty.** Fashion GMV grew 42% against beauty's 25%.",
       "**Quick commerce is spreading.** Nykaa Now went from 3 cities in Q1 FY26 to 15 in Q2 FY27, and the company is targeting more than 25 by the end of FY27.",
       "**International beauty is the fastest-growing slice.** The Global Store's 60% GMV growth is more than double the beauty business overall.",
       "**Nykaa is building its own brands.** House of Nykaa and acquisitions like Simply Nam put Nykaa's own products on the same shelf as yours.",
