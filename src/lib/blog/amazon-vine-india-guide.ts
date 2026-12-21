@@ -3,17 +3,19 @@ import type { BlogPost } from "./types";
 export const amazonVineIndiaGuide: BlogPost = {
   slug: "amazon-vine-india-guide",
   title: "Amazon Vine in India: How It Works, Who's Eligible and How to Use It for a Launch",
-  titleTag: "Amazon Vine India Guide (2026): Eligibility, Fees, Enrollment & Launch Strategy",
+  titleTag: "Amazon Vine India (2026): What the Vine Program Is, Eligibility & Fees for Sellers",
   metaDescription:
-    "How Amazon Vine works for Amazon.in sellers: eligibility (Brand Registry, under 30 reviews, FBA offer), how the enrollment fee is charged, the real cost of free units, and how to use Vine reviews as part of a product launch.",
+    "What is Amazon Vine? How the Vine program works on Amazon.in: seller eligibility (Brand Registry, under 30 reviews, FBA offer), the enrollment fee, the real cost of free units, and how to use Vine reviews in a launch.",
   excerpt:
     "A new listing with zero or two reviews struggles to convert, however good the product. Amazon Vine is the one review programme Amazon allows for free products. Here's how it works on Amazon.in and how to plan it into a launch.",
   category: "Amazon Operations",
   author: "Pexeta Team",
   datePublished: "2026-11-24",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-21",
   readMinutes: 6,
   keywords: [
+    "amazon vine",
+    "amazon vine program",
     "amazon vine india",
     "amazon vine eligibility",
     "amazon vine enrollment fee",

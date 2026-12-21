@@ -3,17 +3,18 @@ import type { BlogPost } from "./types";
 export const sellingOnFlipkartGuide: BlogPost = {
   slug: "selling-on-flipkart-guide",
   title: "How to Sell on Flipkart in 2026: Registration, Documents, Fees and Fulfilment",
-  titleTag: "How to Sell on Flipkart (2026): Seller Registration Steps, Documents & Fees",
+  titleTag: "Flipkart Seller Registration (2026): Seller Hub Sign-up, Documents & Fees",
   metaDescription:
-    "Step-by-step Flipkart seller registration on Seller Hub: GSTIN (or PAN for books), bank and pickup details, documents by business type, approval time, the fees per order, payment cycle, and Fulfilment by Flipkart vs self-ship.",
+    "Flipkart Seller Hub (seller.flipkart.com) is where sellers sign in. New to selling on Flipkart? The registration steps, documents by business type, GSTIN rules, approval time, per-order fees and payment cycle explained.",
   excerpt:
     "Registering on Flipkart is free and takes a few steps on Seller Hub. Here's what you need ready, how approval and payments work, and what to check before you price your first listing.",
   category: "Marketplace Strategy",
   author: "Pexeta Team",
   datePublished: "2026-12-02",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-21",
   readMinutes: 6,
   keywords: [
+    "flipkart seller",
     "how to sell on flipkart",
     "flipkart seller registration",
     "flipkart seller documents",
