@@ -79,6 +79,7 @@ import { shopifyPlansPricingIndia2026 } from "./shopify-plans-pricing-india-2026
 import { woocommerceToShopifyMigrationIndia } from "./woocommerce-to-shopify-migration-india";
 import { myntraAdsPlaPcaDisplayGuide } from "./myntra-ads-pla-pca-display-guide";
 import { myntraVsNykaaVsAjioWhichFirst } from "./myntra-vs-nykaa-vs-ajio-which-first";
+import { nykaaQ2Fy27WhatItMeansForBrands } from "./nykaa-q2-fy27-what-it-means-for-brands";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -152,6 +153,7 @@ const ALL: BlogPost[] = [
   woocommerceToShopifyMigrationIndia,
   myntraAdsPlaPcaDisplayGuide,
   myntraVsNykaaVsAjioWhichFirst,
+  nykaaQ2Fy27WhatItMeansForBrands,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
