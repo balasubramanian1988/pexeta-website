@@ -81,6 +81,7 @@ import { myntraAdsPlaPcaDisplayGuide } from "./myntra-ads-pla-pca-display-guide"
 import { myntraVsNykaaVsAjioWhichFirst } from "./myntra-vs-nykaa-vs-ajio-which-first";
 import { nykaaQ2Fy27WhatItMeansForBrands } from "./nykaa-q2-fy27-what-it-means-for-brands";
 import { fastFashionDeliveryMyntraMNowAjioRushNykaaNow } from "./fast-fashion-delivery-myntra-m-now-ajio-rush-nykaa-now";
+import { ajioBeautyTiraWhatBeautyBrandsShouldKnow } from "./ajio-beauty-tira-what-beauty-brands-should-know";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -156,6 +157,7 @@ const ALL: BlogPost[] = [
   myntraVsNykaaVsAjioWhichFirst,
   nykaaQ2Fy27WhatItMeansForBrands,
   fastFashionDeliveryMyntraMNowAjioRushNykaaNow,
+  ajioBeautyTiraWhatBeautyBrandsShouldKnow,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
