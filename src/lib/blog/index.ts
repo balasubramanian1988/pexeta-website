@@ -82,6 +82,8 @@ import { myntraVsNykaaVsAjioWhichFirst } from "./myntra-vs-nykaa-vs-ajio-which-f
 import { nykaaQ2Fy27WhatItMeansForBrands } from "./nykaa-q2-fy27-what-it-means-for-brands";
 import { fastFashionDeliveryMyntraMNowAjioRushNykaaNow } from "./fast-fashion-delivery-myntra-m-now-ajio-rush-nykaa-now";
 import { ajioBeautyTiraWhatBeautyBrandsShouldKnow } from "./ajio-beauty-tira-what-beauty-brands-should-know";
+import { amazonIndiaDealFeesJanuary2027 } from "./amazon-india-deal-fees-january-2027";
+import { sponsoredBrandsCostControlRetiredMarch2027 } from "./sponsored-brands-cost-control-retired-march-2027";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -158,6 +160,8 @@ const ALL: BlogPost[] = [
   nykaaQ2Fy27WhatItMeansForBrands,
   fastFashionDeliveryMyntraMNowAjioRushNykaaNow,
   ajioBeautyTiraWhatBeautyBrandsShouldKnow,
+  amazonIndiaDealFeesJanuary2027,
+  sponsoredBrandsCostControlRetiredMarch2027,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(

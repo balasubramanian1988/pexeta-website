@@ -52,7 +52,7 @@ export const sellingOnTataCliqGuide: BlogPost = {
 
     { kind: "h2", text: "Step 3: The agreement" },
     { kind: "p", text: "Once the brand is approved, Tata CLiQ emails a seller agreement with the **commercial terms**, including commission, negotiated for your brand and category. There is no upfront registration fee. The agreement is signed on **₹300 stamp paper**. Under it, you are responsible for making sure products and listings follow the law, including the **Legal Metrology** rules on label declarations. Our [Legal Metrology guide](/blog/legal-metrology-rules-online-sellers-listing-labels) covers what to check." },
-    { kind: "p", text: "As with any curated marketplace, work out your full cost per unit at the agreed commission, discounts, returns and shipping before signing. Our [profit-per-unit guide](/blog/amazon-india-profit-per-unit) shows the method." },
+    { kind: "p", text: "As with any curated marketplace, work out your full cost per unit at the agreed commission, discounts, returns and shipping before signing. Our [profit-per-unit guide](/blog/amazon-india-profit-per-unit-calculation) shows the method." },
 
     { kind: "h2", text: "Step 4: Seller Zone and catalogue" },
     { kind: "p", text: "After the signed agreement, you register on **Tata CLiQ Seller Zone**, receive login credentials by email and start uploading your catalogue. Tata CLiQ's catalogue team reviews listings manually. The rules that most often hold launches up:" },

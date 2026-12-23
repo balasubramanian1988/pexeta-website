@@ -55,7 +55,7 @@ export const amazonProductOpportunityExplorerGuide: BlogPost = {
       "**Check competition:** how many products are in the niche, how concentrated click share is among the top few, and how recently those products launched.",
       "**Read the review insights** to see what customers complain about in existing products. That's your product-improvement list.",
       "**Read the return reasons.** A niche with high returns for size or quality issues tells you what your listing and product must get right.",
-      "**Check price and fees** against your landed cost to see whether there's margin left. Our [profit-per-unit guide](/blog/amazon-india-profit-per-unit) shows how to work this out.",
+      "**Check price and fees** against your landed cost to see whether there's margin left. Our [profit-per-unit guide](/blog/amazon-india-profit-per-unit-calculation) shows how to work this out.",
     ] },
 
     { kind: "h2", text: "For Indian exporters" },

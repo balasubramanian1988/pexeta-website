@@ -11,7 +11,7 @@ export const amazonCouponsLightningDealsIndia: BlogPost = {
   category: "Marketplace Strategy",
   author: "Pexeta Team",
   datePublished: "2026-11-29",
-  dateModified: "2026-11-29",
+  dateModified: "2026-12-23",
   readMinutes: 6,
   keywords: [
     "amazon coupons india sellers",
@@ -49,7 +49,7 @@ export const amazonCouponsLightningDealsIndia: BlogPost = {
       "It must be **new**, not restricted, and compliant with Amazon's review policies.",
       "Include as many variations as possible. For clothing and shoes, at least **50% of variations** must be in the deal; Seller Central shows the minimum when you create it.",
     ] },
-    { kind: "p", text: "Any fee for a deal is shown in Seller Central when you create it. Check it against your margin before submitting." },
+    { kind: "p", text: "From **5 January 2027**, deals with a Deals badge carry a fee of ₹25 per ASIN per day plus 0.25% of deal sales (capped at ₹500 per parent ASIN per day). See [Amazon.in deal fees from January 2027](/blog/amazon-india-deal-fees-january-2027), and check the fee in Seller Central against your margin before submitting." },
 
     { kind: "h2", text: "Prime-only offers" },
     { kind: "p", text: "You can target a coupon at **Prime members only**. During **Prime Day**, Prime customers get exclusive access to discounts listed by Prime sellers. For both, your product needs the Prime badge, through FBA or Seller Fulfilled Prime." },
@@ -67,7 +67,7 @@ export const amazonCouponsLightningDealsIndia: BlogPost = {
 
     { kind: "h2", text: "How we plan discounts for the brands we manage" },
     { kind: "ol", items: [
-      "**Work out the floor price first.** Know your [profit per unit](/blog/amazon-india-profit-per-unit) after fees, ads and returns, and never discount below it.",
+      "**Work out the floor price first.** Know your [profit per unit](/blog/amazon-india-profit-per-unit-calculation) after fees, ads and returns, and never discount below it.",
       "**Check stock.** A deal that sells out early wastes the slot, and a [stockout](/blog/cost-of-stockouts-amazon-india) after it costs ranking.",
       "**Avoid stacking.** A coupon on top of a deal price can push the effective discount far past what you planned.",
       "**Raise ad budgets during the deal.** Discounted listings convert better, so [Sponsored Products](/blog/amazon-sponsored-ads-types-guide) spend goes further, but watch [ACoS and TACoS](/blog/acos-vs-tacos-amazon-india).",
