@@ -59,7 +59,7 @@ export const meeshoFees202627WhatChanged: BlogPost = {
       "**Shipping and returns** are your main Meesho costs; check the shipping shown in the supplier panel for each product and weight.",
       "**Return and RTO Assurance**: compare its cost with your actual return rate.",
       "**Ads**: Meesho expects ad income to grow, so expect more competition for paid placement.",
-      "**Compare across marketplaces** using the same product: see [Amazon vs Flipkart for D2C brands](/blog/amazon-vs-flipkart-d2c-brands).",
+      "**Compare across marketplaces** using the same product: see [Amazon vs Flipkart for D2C brands](/blog/amazon-vs-flipkart-new-d2c-brand).",
     ] },
 
     { kind: "faq", items: [
