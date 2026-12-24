@@ -84,6 +84,9 @@ import { fastFashionDeliveryMyntraMNowAjioRushNykaaNow } from "./fast-fashion-de
 import { ajioBeautyTiraWhatBeautyBrandsShouldKnow } from "./ajio-beauty-tira-what-beauty-brands-should-know";
 import { amazonIndiaDealFeesJanuary2027 } from "./amazon-india-deal-fees-january-2027";
 import { sponsoredBrandsCostControlRetiredMarch2027 } from "./sponsored-brands-cost-control-retired-march-2027";
+import { amazonIndiaFeeChangesJanuaryFebruary2027 } from "./amazon-india-fee-changes-january-february-2027";
+import { flipkartFeeChanges2026TimelineSellers } from "./flipkart-fee-changes-2026-timeline-sellers";
+import { meeshoFees202627WhatChanged } from "./meesho-fees-2026-27-what-changed";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -162,6 +165,9 @@ const ALL: BlogPost[] = [
   ajioBeautyTiraWhatBeautyBrandsShouldKnow,
   amazonIndiaDealFeesJanuary2027,
   sponsoredBrandsCostControlRetiredMarch2027,
+  amazonIndiaFeeChangesJanuaryFebruary2027,
+  flipkartFeeChanges2026TimelineSellers,
+  meeshoFees202627WhatChanged,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
