@@ -87,6 +87,7 @@ import { sponsoredBrandsCostControlRetiredMarch2027 } from "./sponsored-brands-c
 import { amazonIndiaFeeChangesJanuaryFebruary2027 } from "./amazon-india-fee-changes-january-february-2027";
 import { flipkartFeeChanges2026TimelineSellers } from "./flipkart-fee-changes-2026-timeline-sellers";
 import { meeshoFees202627WhatChanged } from "./meesho-fees-2026-27-what-changed";
+import { flipkartAdsFoodFmcgSellers } from "./flipkart-ads-food-fmcg-sellers";
 
 const ALL: BlogPost[] = [
   acosVsTacos,
@@ -168,6 +169,7 @@ const ALL: BlogPost[] = [
   amazonIndiaFeeChangesJanuaryFebruary2027,
   flipkartFeeChanges2026TimelineSellers,
   meeshoFees202627WhatChanged,
+  flipkartAdsFoodFmcgSellers,
 ];
 
 export const POSTS: BlogPost[] = [...ALL].sort(
